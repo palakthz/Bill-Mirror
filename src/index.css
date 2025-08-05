@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  /* Change the text color to Lemon Chiffon */
+  @apply bg-[#0D3B66] text-[#0C342C]; 
+  font-family: 'Poppins', sans-serif;
+}
