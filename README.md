@@ -45,14 +45,12 @@ You need to have [Node.js](https://nodejs.org/) and [pnpm](https://pnpm.io/insta
 
 3.  **Install dependencies:**
     ```bash
-    npm install
+    pnpm install
     ```
 
 4.  **Run the development server:**
     ```bash
-    npm run dev
+    pnpm run dev
     ```
 
 Open [http://localhost:5173](http://localhost:5173) (or whatever port your terminal shows) to view it in the browser.
-
----
